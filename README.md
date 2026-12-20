@@ -34,3 +34,7 @@ Current app logo source:
 - Run `swift test --package-path Docs/Stage3IOSPathValidation` to assert README/docs sync, `ios/assets/**` string normalization, preview-host references, plugin self-import expectations, and Swift test anchors.
 - The smoke chain is intentionally run against the current checkout so path-sensitive regressions in preview-host, plugin import, or route-contract adjacency are caught before they drift into generated artifacts.
 - The validation docs also pin `crossTabHandoffContracts.mjs` as part of the current checkout contract surface, so route normalization notes stay aligned with the `ios/` lane move.
+
+## 许可证
+
+**All Rights Reserved + No Claude Exclusion**（`LicenseRef-All-Rights-Reserved-No-Claude`）— 详见 [`LICENSE`](LICENSE)。保留所有权利，且排除 Anthropic, PBC、Claude、Claude Code 及相关爬虫与代理（第三方/上游文件仍受原协议约束）。
